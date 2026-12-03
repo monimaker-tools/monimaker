@@ -1,0 +1,13 @@
+# This repository is documentation only. Never commit secrets or server code.
+.secrets/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.hex
+*.p12
+id_rsa
+id_ed25519
+node_modules/
+.DS_Store
