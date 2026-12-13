@@ -2,6 +2,8 @@
 
 [![Monimaker MCP connector](https://glama.ai/mcp/connectors/app.netlify.monimaker-tools/monimaker/badges/score.svg)](https://glama.ai/mcp/connectors/app.netlify.monimaker-tools/monimaker)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/monimaker-tools-netlify-app-agent-84580618/badge.svg)](https://www.tensorblock.co/mcp/servers/monimaker-tools-netlify-app-agent-84580618)
+
 Monimaker is a hosted MCP server and HTTP API with 118 pay-per-call tools for AI agents. There is no signup, no account and no API key. You pay per successful call in USDC with the [x402](https://www.x402.org/) protocol. Bad input (HTTP 400) and upstream outages are not charged. Every result carries `source` and `asOf`.
 
 It covers crypto and market data, ID and tax checks (RFC, CURP, CPF, NIF, IBAN, EU VAT), documents and web pages, SEC, FDA and Congress data, weather and site data, GPU and LLM prices, SEO and indexing helpers, and prompt, command and spend guards.
